@@ -1,16 +1,16 @@
 import React from "react";
+import "./header.css";
 
-
-function Header({handleStart, handleReset, time, fastestTime}) {
+const Header = ({handleStart, handleRestart, time, fastestTime}) => {
     return (
         <>
-            <h1>Match The Pair</h1>
-            <h2> Current Time: {time}</h2>
-            <h2> Fastest Time: {fastestTime !== null ? `${fastestTime} Seconds` : `N/A`}</h2>
-            <button onClick={handleReset}>Reset</button>
+            <h1>Match the Pairs</h1>
+            <h2>Current time: {time} seconds</h2>
+            <h2>Fastest time: {fastestTime !== null ? `${fastestTime} seconds` : "N/A"}</h2>
             <button onClick={handleStart}>Start</button>
+            <button onClick={handleRestart}>Restart</button>
         </>
     );
-}
+};
 
-export default Header
+export default Header;
