@@ -1,0 +1,12 @@
+# dependencies
+node_modules/
+
+# package manager locks (optional: remove if you want to track them)
+package-lock.json
+yarn.lock
+
+# misc
+.env
+.DS_Store
+.env
+.env.local
